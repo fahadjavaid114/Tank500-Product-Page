@@ -4,6 +4,8 @@ Fahad Javaid originally created this static vehicle showcase for a Web Technolog
 
 This is an independent educational portfolio page, not an official GWM or Sazgar site, and contains no verified vehicle specifications or commercial services. Unverified third-party photography, logos, marketing copy and broken remote links were excluded from the public edition; neutral placeholders are displayed instead.
 
+**Live demo:** [Open on GitHub Pages](https://fahadjavaid114.github.io/Tank500-Product-Page/)
+
 ## Run locally
 
 Open `index.html`, or serve the folder with `python -m http.server 8000` and open the local address. No build step is required.
